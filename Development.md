@@ -4,7 +4,13 @@ You need both [.NET Core 3.1 SDK](https://dotnet.microsoft.com/download/dotnet-c
 
 You also need [Docker Desktop](https://www.docker.com/products/docker-desktop) if you plan on running this in Docker.
 
-To install the required dotnet tools, type:
+You will need to install `dotnet-script` globally by typing:
+
+```
+dotnet tool install --global dotnet-script
+```
+
+Then install the project's required dotnet tools:
 
 ```
 dotnet tool restore
