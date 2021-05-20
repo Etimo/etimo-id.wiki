@@ -42,7 +42,7 @@ You can access the database GUI from https://localhost:8011
 
 ## Building / running
 
-Run etimo-id by typing `dotnet run --project Etimo.Id.Api`
+Run etimo-id by typing `dotnet run --project src/Etimo.Id.Api`
 
 Or by using the `run.csx` script.
 
