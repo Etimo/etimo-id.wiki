@@ -38,13 +38,21 @@ You can of course customize the connection string.
 
 ## Setting up database
 
-Start the database server by typing `docker-compose -f docker-compose.db.yml up -d`
+Start the database server by typing:
+
+```
+docker-compose -f docker-compose.db.yml up -d
+```
 
 You can access the database GUI from https://localhost:8011
 
 ## Building / running
 
-Run etimo-id by typing `dotnet run --project src/Etimo.Id.Api`
+Run etimo-id by typing:
+
+```
+dotnet run --project src/Etimo.Id.Api
+```
 
 Or by using the `run.csx` script.
 
