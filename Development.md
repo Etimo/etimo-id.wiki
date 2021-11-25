@@ -31,8 +31,10 @@ This will add private and public keys to your user-secrets.
 Setup your connection string by using `dotnet user-secrets`:
 
 ```
-dotnet user-secrets --project src/Etimo.Id.Api set ConnectionStrings:EtimoId <CONNECTIONSTRING>
+dotnet user-secrets --project src/Etimo.Id.Api set ConnectionStrings:EtimoId "Server=postgres;Port=5432;Database=root;User Id=root;Password=root;"
 ```
+
+You can of course customize the connection string.
 
 ## Setting up database
 
